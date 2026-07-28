@@ -17,5 +17,7 @@ Sculk: Poison II, Nausea
 Ink: Poison, Nausea
 
 ## Command
-```/blood get <target>
-/blood set <target> <blood_type>```
+```
+/blood get <target>
+/blood set <target> <blood_type>
+```
