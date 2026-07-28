@@ -10,8 +10,12 @@ Ink: Poison, Nausea
 
 ## Blood Effects for Others:
 Mortal: Nausea
-Vamp: Nausea
+Vampire: Nausea
 Divine: Regen, Nausea
 God: Regen, Saturation, Nausea
 Sculk: Poison II, Nausea
 Ink: Poison, Nausea
+
+## Command
+```/blood get <target>
+/blood set <target> <blood_type>```
