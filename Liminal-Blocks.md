@@ -1,3 +1,5 @@
 Liminal Blocks are inspired by the Backrooms
 
-Artist: DuckierHawk4222
+
+# Artist
+DuckierHawk4222
