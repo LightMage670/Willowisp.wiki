@@ -1,4 +1,4 @@
-Blood may be used by vampires as food, providing positive effects, and certain blood types are used in crafting recipes in [[Souls|other parts]] of the mod.
+Blood may be used by vampires as food, providing positive effects, and certain blood types are used in crafting recipes in [[other parts|Souls]] of the mod.
 
 ## Blood Effects for Vampires:
 Mortal: Regeneration, Saturation
