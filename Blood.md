@@ -33,3 +33,5 @@ Ink: Poison, Nausea
 /blood get <target>
 /blood set <target> <blood_type>
 ```
+
+Artist: Lilkokoma
