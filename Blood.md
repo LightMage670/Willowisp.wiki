@@ -3,13 +3,13 @@ Blood may be used by vampires as food, providing positive effects, and certain b
 ## Blood Effects for Vampires:
 Mortal: Regeneration, Saturation
 
-Vampire: Hunger
+Vampire: Hunger, Saturation
 
-Divine: Strength, Regeneration, Saturation
+Divine: Strength, Regeneration II, Saturation
 
-God: Speed, Strength, Regeneration, Saturation
+God: Speed II, Strength II, Regeneration III, Saturation
 
-Sculk: Slowness, Weakness, Blindness
+Sculk: Slowness, Weakness II, Blindness
 
 Ink: Poison, Nausea
 
@@ -23,14 +23,14 @@ Divine: Regen, Nausea
 
 God: Regen, Saturation, Nausea
 
-Sculk: Poison II, Nausea
+Sculk: Poison III, Nausea II
 
-Ink: Poison, Nausea
+Ink: Poison, Nausea II
 
 
 ## Command
 ```
-/blood get <target>
+/blood get [target]
 /blood set <target> <blood_type>
 ```
 
