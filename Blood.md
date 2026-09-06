@@ -1,9 +1,13 @@
-Blood may be used by vampires as food, providing positive effects, and certain blood types are used in crafting recipes in [[other parts|Souls]] of the mod.
+Blood Vials may be used by vampires as food, providing positive effects, and certain blood types are used in crafting recipes in [[other parts|Souls]] of the mod. Fangs may be used only by vampires to instantly gain the effects of blood, though they have a two minute cooldown.
 
 ## Blood Effects for Vampires:
 Mortal: Regeneration, Saturation
 
+Magic: Regeneration II, Saturation
+
 Vampire: Hunger, Saturation
+
+Bad: Hunger, Poison
 
 Divine: Strength, Regeneration II, Saturation
 
@@ -17,7 +21,11 @@ Ink: Poison, Nausea
 ## Blood Effects for Others:
 Mortal: Nausea
 
+Magic: Nausea
+
 Vampire: Nausea
+
+Bad: Nausea, Poison
 
 Divine: Regen, Nausea
 
