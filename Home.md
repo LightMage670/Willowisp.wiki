@@ -1,4 +1,4 @@
-Welcome to the smpcolon3 wiki!
+Welcome to the Willowisp Content Mod wiki!
 
 [[Blood]]
 [[Souls]]
